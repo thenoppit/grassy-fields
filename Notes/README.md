@@ -5,7 +5,7 @@
 ## How to use it
 
 1. **One topic per note**, with a `##` heading and the date
-2. **Commands go in code blocks** so they can be copy-pasted
+2. **Commands go in code blocks/ text blocks** so they can be copy-pasted ie, ```bash 'your cmd' ```    
 3. New scratch file? Create `topic.md` and add it to the table above
 4. Commit small — same rules as the field 🚜
 
