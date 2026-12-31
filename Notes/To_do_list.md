@@ -9,3 +9,7 @@
 ## Voice activation
 
 > everyones voice has a different hertz and so we get the mic to detect who's voice it is and display "Hello (name)"
+
+## BOP IT on the board
+
+> have the code tell you what to do and use all the digital inputs
