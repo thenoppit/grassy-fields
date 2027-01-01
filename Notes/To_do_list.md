@@ -1,6 +1,9 @@
 # ✅ To-Do List
 
-> The field needs tending. Here's what's on the list (add to do's below here).
+> The field needs tending. Here's what's on the list.
+(add to do's below here).
+↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓↓
+
 
 ## Picture on matrix!
 
@@ -13,3 +16,8 @@
 ## BOP IT on the board
 
 > have the code tell you what to do and use all the digital inputs
+
+## Folling on from BOP IT ↓
+
+> We could make a simple chat bot which you could talk to with the mic input
+
